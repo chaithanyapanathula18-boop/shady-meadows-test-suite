@@ -1,0 +1,22 @@
+{
+  "name": "shady-meadows-playwright",
+  "version": "2.0.0",
+  "description": "Playwright UI tests for Shady Meadows B&B",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:mobile": "playwright test --project=mobile-chrome",
+    "test:homepage": "playwright test tests/homepage.spec.ts",
+    "test:admin": "playwright test tests/admin.spec.ts",
+    "test:ci": "CI=true playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
